@@ -1,0 +1,40 @@
+![GoklahLabs: Ideias que se tornam tecnologia.](imagens/banner.png)
+
+**Laboratório independente de software.** Apps, programas, sistemas e sites, com segurança.
+
+Você traz a ideia. A gente entrega pronto, seguro e no ar.
+
+### O que a gente faz
+
+- **Aplicativos Android**, publicados na Google Play
+- **Programas para Windows**
+- **Sistemas web**, painéis e plataformas
+- **Sites** institucionais e landing pages
+- **Extensões de navegador, bots e automações**
+
+### Como a gente trabalha
+
+- A inteligência artificial acelera a construção, e uma pessoa revisa cada etapa.
+- Todo projeto passa por uma auditoria de segurança própria, com **240 áreas** e mais de **1.500 itens de verificação**, antes de ser publicado.
+- Do planejamento à publicação, com suporte depois da entrega.
+
+### Apps
+
+<table>
+  <tr>
+    <td width="96"><a href="https://github.com/GoklahLabs/Tato"><img src="imagens/tato.png" width="72" alt="Ícone do Tato"></a></td>
+    <td><a href="https://github.com/GoklahLabs/Tato"><b>Tato</b></a><br>Seu celular vira mouse, teclado e controle remoto do computador, por Bluetooth ou Wi-Fi.<br><a href="https://goklahlabs.com.br/tato">goklahlabs.com.br/tato</a></td>
+  </tr>
+  <tr>
+    <td width="96"><a href="https://github.com/GoklahLabs/Nogueira"><img src="imagens/nogueira.png" width="72" alt="Ícone do Afinador Nogueira"></a></td>
+    <td><a href="https://github.com/GoklahLabs/Nogueira"><b>Afinador Nogueira</b></a><br>Afinador para violão, viola caipira, cavaquinho, ukulele e qualquer instrumento.<br><a href="https://goklahlabs.com.br/nogueira">goklahlabs.com.br/nogueira</a></td>
+  </tr>
+</table>
+
+O código dos projetos é privado. Os repositórios públicos mostram cada app, as novidades e as versões.
+
+### Contato
+
+[Site](https://goklahlabs.com.br) · [hello@goklahlabs.com.br](mailto:hello@goklahlabs.com.br) · [Instagram](https://www.instagram.com/goklah.labs) · [Telegram](https://t.me/GoklahLabs) · [YouTube](https://www.youtube.com/@GoklahLabs) · [99Freelas](https://www.99freelas.com.br/user/GoklahLabs)
+
+<sub>Independent software lab from Brazil: Android apps, Windows programs, web systems and websites, built with AI, reviewed by a person and checked by our own security audit.</sub>
