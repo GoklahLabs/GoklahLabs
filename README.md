@@ -29,6 +29,10 @@ Você traz a ideia. A gente entrega pronto, seguro e no ar.
     <td width="96"><a href="https://github.com/GoklahLabs/Nogueira"><img src="imagens/nogueira.png" width="72" alt="Ícone do Afinador Nogueira"></a></td>
     <td><a href="https://github.com/GoklahLabs/Nogueira"><b>Afinador Nogueira</b></a><br>Afinador para violão, viola caipira, cavaquinho, ukulele e qualquer instrumento.<br><a href="https://goklahlabs.com.br/nogueira">goklahlabs.com.br/nogueira</a></td>
   </tr>
+  <tr>
+    <td width="96"><a href="https://github.com/GoklahLabs/ShutUp"><img src="imagens/shutup.png" width="72" alt="Ícone do ShutUp!"></a></td>
+    <td><a href="https://github.com/GoklahLabs/ShutUp"><b>ShutUp!</b></a><br>Bloqueador de chamadas: você escolhe quem não pode te ligar, por DDD, número, país ou contatos.<br><a href="https://goklahlabs.com.br/shutup">goklahlabs.com.br/shutup</a></td>
+  </tr>
 </table>
 
 O código dos projetos é privado. Os repositórios públicos mostram cada app, as novidades e as versões.
