@@ -35,7 +35,16 @@ Você traz a ideia. A gente entrega pronto, seguro e no ar.
   </tr>
 </table>
 
-O código dos projetos é privado. Os repositórios públicos mostram cada app, as novidades e as versões.
+### Programas para Windows
+
+<table>
+  <tr>
+    <td width="96"><a href="https://github.com/GoklahLabs/NitidFX"><img src="imagens/icone-nitidfx.png" width="72" alt="Ícone do NitidFX"></a></td>
+    <td><a href="https://github.com/GoklahLabs/NitidFX"><b>NitidFX</b></a><br>Som, voz e imagem nítidos: som mais alto e limpo, microfone sem barulho e webcam com fundo desfocado ou trocado.<br><a href="https://goklahlabs.com.br/nitidfx">goklahlabs.com.br/nitidfx</a></td>
+  </tr>
+</table>
+
+O código dos projetos é privado. Os repositórios públicos mostram cada app e programa, as novidades e as versões.
 
 ### Contato
 
