@@ -48,6 +48,15 @@ Você traz a ideia. A gente entrega pronto, seguro e no ar.
   </tr>
 </table>
 
+### Sites e sistemas web
+
+<table>
+<tr>
+<td width="96"><a href="https://github.com/GoklahLabs/Kanivette"><img src="https://raw.githubusercontent.com/GoklahLabs/Kanivette/main/imagens/icone.png" width="72" alt="Ícone do Kanivette"></a></td>
+<td><a href="https://github.com/GoklahLabs/Kanivette"><b>Kanivette</b></a><br>Um canivete de ferramentas para o dia a dia: mais de 550 ferramentas grátis no navegador para PDF, fotos, contas, textos e vídeo, sem cadastro e sem anúncio.<br><a href="https://goklahlabs.com.br/kanivette">goklahlabs.com.br/kanivette</a></td>
+</tr>
+</table>
+
 O código dos projetos é privado. Os repositórios públicos mostram cada app e programa, as novidades e as versões.
 
 ### Contato
